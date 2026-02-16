@@ -1,0 +1,8 @@
+conseptos basicos
+git init
+gitconfig --global user.name"maunivioca14-art"
+gitconfig --global user.email maunivioca14@inemkennedy.edu.co
+ git config user.name
+git config user.email
+clear
+git status

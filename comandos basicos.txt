@@ -8,3 +8,8 @@ clear
 git status
 git add .
 git commit -m "Listo para subir"
+
+git commit -m "Segundo commit"
+git push -u origin master
+git remote add origin https://github.com/maunivioca14-art/primer_repositorio.git
+primer_repositorio

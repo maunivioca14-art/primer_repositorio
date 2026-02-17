@@ -6,3 +6,5 @@ gitconfig --global user.email maunivioca14@inemkennedy.edu.co
 git config user.email
 clear
 git status
+git add .
+git commit -m "Listo para subir"
